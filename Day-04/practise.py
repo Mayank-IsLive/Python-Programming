@@ -47,3 +47,24 @@ if (year % 400 == 0) or (year % 4 == 0 and year % 100 != 0):
     print("Leap Year")
 else:
     print("Not a Leap Year")
+    
+    
+    
+    
+# =====================If- elif Ladder =========================== 
+# Q5 Checking Temperatures by elif conditions...
+
+temp = float(input("Enter Temperature (Celsius Only) :- "))
+
+if temp < 0:
+    print(f"Freezing Cold ")
+elif temp == 0 or temp < 10:
+    print(f"Very Cold")
+elif temp == 10 or temp <= 20:
+    print(f"Cold")
+elif temp == 20 or temp <= 30:
+    print("Pleasant")
+elif temp == 30 or temp <= 40:
+    print(f"Hot")
+else:
+    print(f"Very Hot")
